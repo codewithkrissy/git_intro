@@ -1,1 +1,2 @@
 Kristin Pinilla
+pinillak@oregonstate.edu
